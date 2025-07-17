@@ -1,7 +1,32 @@
 [project]
 name = "midnight-echo"
 version = "0.1.0"
-description = "Add your description here"
+description = "午夜回响 - 情感树洞与疗愈路径生成器"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "streamlit>=1.28.0",
+    "nltk>=3.8.1",
+    "textblob>=0.17.1",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "plotly>=5.15.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "streamlit-lottie>=0.0.5",
+    "streamlit-option-menu>=0.3.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["midnight_echo"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.4.0",
+    "black>=23.7.0",
+    "flake8>=6.0.0",
+]
