@@ -1,3 +1,6 @@
+
+[🇨🇳 中文 | 🇺🇸 English](README.md | README_EN.md)
+
 # 🌙 午夜回响 Midnight Echo
 
 > 情感树洞与疗愈路径生成器
